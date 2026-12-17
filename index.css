@@ -1,3 +1,18 @@
 .header-title {
     color: cornflowerblue;
 }
+
+.header-list {
+    color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+    color: hotpink;
+    background-color: aqua;
+    border-radius: 5px;
+}
+
+.header-button p {
+    color: red;
+}
